@@ -19,4 +19,4 @@
 - 🌱 Базы данных: индексы, транзакции, ACID
 - 🌱 Многопоточность
 
-**Стек:** Java · SQL / PostgreSQL · Git · IntelliJ IDEA · Postman · ngrok
+**Стек:** Java · SQL / PostgreSQL · Git · IntelliJ IDEA · Postman · ngrok · Docker
